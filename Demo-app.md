@@ -89,6 +89,6 @@ value('Marcel Kloubert');
 
 The following modules are currently embedded:
 
-* Enumerable (nativescript-enumerable)
-* Observable (data/observable)
-* ObservableArray (data/observable-array)
+* Enumerable (`nativescript-enumerable`)
+* Observable (`data/observable`)
+* ObservableArray (`data/observable-array`)
