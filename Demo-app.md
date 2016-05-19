@@ -57,8 +57,6 @@ var seq = Enumerable.create(1, 2, 3);
 var str = toStringList(seq);
 ```
 
-<img src="https://raw.githubusercontent.com/mkloubert/nativescript-enumerable/master/images/codeeditor5.png" width="384">
-
 #### value
 
 ```javascript
@@ -71,7 +69,7 @@ Sets the value for `Value` section.
 value('Marcel Kloubert');
 ```
 
-<img src="https://raw.githubusercontent.com/mkloubert/nativescript-enumerable/master/images/codeeditor6.png" width="384">
+<img src="https://raw.githubusercontent.com/mkloubert/nativescript-enumerable/master/images/codeeditor5.png" width="384">
 
 ### Modules
 
