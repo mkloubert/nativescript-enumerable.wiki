@@ -51,7 +51,10 @@ function tostringlist(seq [, separator = '; ']);
 Returns a sequence / array as joined string.
 
 ```javascript
-value('Marcel Kloubert');
+var seq = Enumerable.create(1, 2, 3);
+
+// "1; 2; 3"
+var str = toStringList(seq);
 ```
 
 <img src="https://raw.githubusercontent.com/mkloubert/nativescript-enumerable/master/images/codeeditor5.png" width="384">
@@ -63,6 +66,10 @@ function value(valueOrObject);
 ```
 
 Sets the value for `Value` section.
+
+```javascript
+value('Marcel Kloubert');
+```
 
 <img src="https://raw.githubusercontent.com/mkloubert/nativescript-enumerable/master/images/codeeditor6.png" width="384">
 
