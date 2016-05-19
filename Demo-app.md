@@ -20,6 +20,20 @@ The editor provides the following custom functions:
 
 #### items
 
+```javascript
+function items(seq) : sequence;
+```
+
+Gets or sets the values for the `Items` section.
+
+```javascript
+var seq = Enumerable.create(1, 2, 3, 4, 5);
+
+items(seq);
+```
+
+<img src="https://raw.githubusercontent.com/mkloubert/nativescript-enumerable/master/images/codeeditor6.png" width="384">
+
 #### print
 
 ```javascript
@@ -60,10 +74,10 @@ var str = toStringList(seq);
 #### value
 
 ```javascript
-function value(valueOrObject);
+function value(valueOrObject) : any;
 ```
 
-Sets the value for `Value` section.
+Gets or sets the value for `Value` section.
 
 ```javascript
 value('Marcel Kloubert');
